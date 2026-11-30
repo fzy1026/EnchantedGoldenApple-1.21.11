@@ -31,7 +31,11 @@ public class SoulSpeedEffectHandler {
                     applyModifier(entity, Attributes.MOVEMENT_SPEED, SPEED_ID, speedAmount, AttributeModifier.Operation.ADD_VALUE);
                     float efficiencyAmount = 1.0F;
                     applyModifier(entity, Attributes.MOVEMENT_EFFICIENCY, EFFICIENCY_ID, efficiencyAmount, AttributeModifier.Operation.ADD_VALUE);
-
+                }
+                else
+                {
+                    applyModifier(entity,Attributes.MOVEMENT_SPEED,SPEED_ID, 0, AttributeModifier.Operation.ADD_VALUE);
+                    applyModifier(entity,Attributes.MOVEMENT_EFFICIENCY,EFFICIENCY_ID, 0, AttributeModifier.Operation.ADD_VALUE);
                 }
             }
         }
